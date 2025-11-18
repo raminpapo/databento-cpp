@@ -1,0 +1,1982 @@
+{
+  "generator_version": "1.0.0",
+  "repo_source": "databento-cpp",
+  "repo_url": "http://local_proxy@127.0.0.1:39616/git/raminpapo/databento-cpp",
+  "repo_fingerprint": "b65ed804439be6d160023dc6f4c7c8466d927261",
+  "generated_at": "2025-11-18T22:23:51.223354Z",
+  "stats": {
+    "total_files": 245,
+    "text_files": 163,
+    "binary_files": 82,
+    "large_files": 0,
+    "total_bytes": 829754
+  },
+  "files": [
+    {
+      "path": ".clang-format",
+      "size": 106,
+      "extension": "",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".clang-tidy",
+      "size": 427,
+      "extension": "",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".gitattributes",
+      "size": 59,
+      "extension": "",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "size": 294,
+      "extension": ".md",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "size": 317,
+      "extension": ".yml",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "size": 196,
+      "extension": ".md",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "size": 1350,
+      "extension": ".md",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/workflows/build.yaml",
+      "size": 3172,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/workflows/release.yaml",
+      "size": 1306,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".gitignore",
+      "size": 59,
+      "extension": "",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 32087,
+      "extension": ".md",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "size": 10557,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "size": 5224,
+      "extension": ".md",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 378,
+      "extension": ".md",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "LICENSE",
+      "size": 9694,
+      "extension": "",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "README.md",
+      "size": 5743,
+      "extension": ".md",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/CompilerWarnings.cmake",
+      "size": 4481,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/Findzstd.cmake",
+      "size": 2487,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/Sanitizers.cmake",
+      "size": 461,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/SourcesAndHeaders.cmake",
+      "size": 2096,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/StandardSettings.cmake",
+      "size": 2732,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/StaticAnalyzers.cmake",
+      "size": 1033,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/Utils.cmake",
+      "size": 1791,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/databentoConfig.cmake.in",
+      "size": 695,
+      "extension": ".in",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/mingw-w64-x86_64.cmake",
+      "size": 576,
+      "extension": ".cmake",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/system.hpp.in",
+      "size": 252,
+      "extension": ".in",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "cmake/version.hpp.in",
+      "size": 229,
+      "extension": ".in",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/CMakeLists.txt",
+      "size": 149,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/historical/CMakeLists.txt",
+      "size": 373,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/historical/batch.cpp",
+      "size": 850,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/historical/metadata.cpp",
+      "size": 2517,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/historical/readme.cpp",
+      "size": 1038,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/historical/symbology_resolve.cpp",
+      "size": 901,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/historical/timeseries_get_range.cpp",
+      "size": 725,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/historical/timeseries_get_range_to_file.cpp",
+      "size": 826,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/live/CMakeLists.txt",
+      "size": 175,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/live/live_smoke_test.cpp",
+      "size": 5758,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/live/readme.cpp",
+      "size": 988,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "examples/live/simple.cpp",
+      "size": 2809,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/batch.hpp",
+      "size": 1763,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/compat.hpp",
+      "size": 879,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/constants.hpp",
+      "size": 2112,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/datetime.hpp",
+      "size": 1812,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/dbn.hpp",
+      "size": 4558,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/dbn_decoder.hpp",
+      "size": 3177,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/dbn_encoder.hpp",
+      "size": 1343,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/dbn_file_store.hpp",
+      "size": 1402,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/buffer.hpp",
+      "size": 2932,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/dbn_buffer_decoder.hpp",
+      "size": 2018,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/http_client.hpp",
+      "size": 1750,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/json_helpers.hpp",
+      "size": 3529,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/scoped_fd.hpp",
+      "size": 758,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/scoped_thread.hpp",
+      "size": 1053,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/tcp_client.hpp",
+      "size": 1371,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/detail/zstd_stream.hpp",
+      "size": 1912,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/enums.hpp",
+      "size": 25543,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/exceptions.hpp",
+      "size": 5244,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/file_stream.hpp",
+      "size": 950,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/fixed_price.hpp",
+      "size": 350,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/flag_set.hpp",
+      "size": 3251,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/historical.hpp",
+      "size": 14946,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/ireadable.hpp",
+      "size": 589,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/iwritable.hpp",
+      "size": 338,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/live.hpp",
+      "size": 2495,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/live_blocking.hpp",
+      "size": 5301,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/live_subscription.hpp",
+      "size": 492,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/live_threaded.hpp",
+      "size": 4912,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/log.hpp",
+      "size": 1328,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/metadata.hpp",
+      "size": 2970,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/pretty.hpp",
+      "size": 1101,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/publishers.hpp",
+      "size": 10572,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/record.hpp",
+      "size": 27379,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/symbol_map.hpp",
+      "size": 3792,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/symbology.hpp",
+      "size": 1325,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/timeseries.hpp",
+      "size": 365,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/v1.hpp",
+      "size": 10486,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/v2.hpp",
+      "size": 5079,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/v3.hpp",
+      "size": 1335,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "include/databento/with_ts_out.hpp",
+      "size": 977,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "live.hpp",
+      "size": 2371,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "live_blocking.hpp",
+      "size": 5256,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "live_subscription.hpp",
+      "size": 492,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "live_threaded.hpp",
+      "size": 4822,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "pkg/.gitignore",
+      "size": 20,
+      "extension": "",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "pkg/PKGBUILD",
+      "size": 876,
+      "extension": "",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "scripts/build.sh",
+      "size": 470,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "scripts/get_version.sh",
+      "size": 298,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "scripts/test.sh",
+      "size": 110,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/batch.cpp",
+      "size": 2692,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/datetime.cpp",
+      "size": 2920,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/dbn.cpp",
+      "size": 3894,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/dbn_constants.hpp",
+      "size": 731,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/dbn_decoder.cpp",
+      "size": 15201,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/dbn_encoder.cpp",
+      "size": 6658,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/dbn_file_store.cpp",
+      "size": 1545,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/detail/buffer.cpp",
+      "size": 2715,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/detail/dbn_buffer_decoder.cpp",
+      "size": 2990,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/detail/http_client.cpp",
+      "size": 6533,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/detail/json_helpers.cpp",
+      "size": 4541,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/detail/scoped_fd.cpp",
+      "size": 533,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/detail/tcp_client.cpp",
+      "size": 4580,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/detail/zstd_stream.cpp",
+      "size": 5359,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/enums.cpp",
+      "size": 28292,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/exceptions.cpp",
+      "size": 3804,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/file_stream.cpp",
+      "size": 1497,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/flag_set.cpp",
+      "size": 1204,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/historical.cpp",
+      "size": 44700,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/live.cpp",
+      "size": 3618,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/live_blocking.cpp",
+      "size": 16964,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/live_threaded.cpp",
+      "size": 9433,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/log.cpp",
+      "size": 2179,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/metadata.cpp",
+      "size": 2438,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/pretty.cpp",
+      "size": 1579,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/publishers.cpp",
+      "size": 42717,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/record.cpp",
+      "size": 25937,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/stream_op_helper.hpp",
+      "size": 4351,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/symbol_map.cpp",
+      "size": 4502,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/symbology.cpp",
+      "size": 4132,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/v1.cpp",
+      "size": 18197,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "src/v2.cpp",
+      "size": 10801,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/CMakeLists.txt",
+      "size": 3709,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/cmake_fetch_content/CMakeLists.txt",
+      "size": 649,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/cmake_fetch_content/project/CMakeLists.txt",
+      "size": 549,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/cmake_fetch_content/project/main.cpp",
+      "size": 107,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/cmake_import/CMakeLists.txt",
+      "size": 1058,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/cmake_import/project/CMakeLists.txt",
+      "size": 189,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/cmake_import/project/main.cpp",
+      "size": 156,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/data/multi-frame.definition.v1.dbn.frag.zst",
+      "size": 1891,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.bbo-1m.v2.dbn.zst",
+      "size": 297,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.bbo-1m.v3.dbn.zst",
+      "size": 299,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.bbo-1s.v2.dbn.zst",
+      "size": 261,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.bbo-1s.v3.dbn.zst",
+      "size": 257,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cbbo-1s.v1.dbn.zst",
+      "size": 169,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cbbo-1s.v2.dbn.zst",
+      "size": 166,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cbbo-1s.v3.dbn.zst",
+      "size": 173,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cbbo.dbn",
+      "size": 513,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cbbo.v1.dbn",
+      "size": 366,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cmbp-1.dbn",
+      "size": 513,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cmbp-1.v1.dbn",
+      "size": 366,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cmbp-1.v1.dbn.zst",
+      "size": 176,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cmbp-1.v2.dbn.zst",
+      "size": 173,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.cmbp-1.v3.dbn.zst",
+      "size": 179,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.dbn",
+      "size": 5972,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.dbn.frag.zst",
+      "size": 391,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.v1.dbn",
+      "size": 2756,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.v1.dbn.frag",
+      "size": 720,
+      "extension": ".frag",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/data/test_data.definition.v1.dbn.frag.zst",
+      "size": 390,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.v1.dbn.zst",
+      "size": 673,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.v2.dbn.frag",
+      "size": 800,
+      "extension": ".frag",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/data/test_data.definition.v2.dbn.zst",
+      "size": 693,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.v3.dbn.frag",
+      "size": 1040,
+      "extension": ".frag",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/data/test_data.definition.v3.dbn.frag.zst",
+      "size": 383,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.definition.v3.dbn.zst",
+      "size": 707,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.imbalance.dbn",
+      "size": 5554,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.imbalance.v1.dbn",
+      "size": 2320,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.imbalance.v1.dbn.zst",
+      "size": 637,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.imbalance.v2.dbn.zst",
+      "size": 661,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.imbalance.v3.dbn.zst",
+      "size": 663,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbo.dbn",
+      "size": 465,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbo.dbz",
+      "size": 245,
+      "extension": ".dbz",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbo.v1.dbn",
+      "size": 318,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbo.v1.dbn.zst",
+      "size": 172,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbo.v2.dbn.zst",
+      "size": 174,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbo.v3.dbn",
+      "size": 472,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbo.v3.dbn.zst",
+      "size": 176,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-1.dbn",
+      "size": 513,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-1.v1.dbn",
+      "size": 366,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-1.v1.dbn.zst",
+      "size": 186,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-1.v2.dbn.zst",
+      "size": 192,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-1.v3.dbn.zst",
+      "size": 194,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-10.dbn",
+      "size": 1089,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-10.v1.dbn",
+      "size": 942,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-10.v1.dbn.zst",
+      "size": 370,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-10.v2.dbn.zst",
+      "size": 374,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.mbp-10.v3.dbn.zst",
+      "size": 376,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1d.dbn",
+      "size": 353,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1d.v1.dbn",
+      "size": 206,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1d.v1.dbn.zst",
+      "size": 101,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1d.v2.dbn.zst",
+      "size": 103,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1d.v3.dbn.zst",
+      "size": 110,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1h.dbn",
+      "size": 465,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1h.v1.dbn",
+      "size": 318,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1h.v1.dbn.zst",
+      "size": 184,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1h.v2.dbn.zst",
+      "size": 186,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1h.v3.dbn.zst",
+      "size": 188,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1m.dbn",
+      "size": 465,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1m.v1.dbn",
+      "size": 318,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1m.v1.dbn.zst",
+      "size": 162,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1m.v2.dbn.zst",
+      "size": 165,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1m.v3.dbn.zst",
+      "size": 166,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1s.dbn",
+      "size": 465,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1s.v1.dbn",
+      "size": 318,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1s.v1.dbn.zst",
+      "size": 155,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1s.v2.dbn.zst",
+      "size": 157,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.ohlcv-1s.v3.dbn.zst",
+      "size": 156,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.statistics.dbn",
+      "size": 256,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.statistics.v1.dbn",
+      "size": 256,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.statistics.v1.dbn.zst",
+      "size": 140,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.statistics.v2.dbn.zst",
+      "size": 139,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.statistics.v3.dbn.zst",
+      "size": 134,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.status.v2.dbn.zst",
+      "size": 188,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.status.v3.dbn.zst",
+      "size": 188,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.tbbo.dbn",
+      "size": 513,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.tbbo.v1.dbn",
+      "size": 366,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.tbbo.v1.dbn.zst",
+      "size": 198,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.tbbo.v2.dbn.zst",
+      "size": 197,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.tbbo.v3.dbn.zst",
+      "size": 200,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.trades.dbn",
+      "size": 449,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.trades.v1.dbn",
+      "size": 302,
+      "extension": ".dbn",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.trades.v1.dbn.zst",
+      "size": 171,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.trades.v2.dbn.zst",
+      "size": 173,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/data/test_data.trades.v3.dbn.zst",
+      "size": 175,
+      "extension": ".zst",
+      "is_binary": true,
+      "is_large": false,
+      "category": "binary"
+    },
+    {
+      "path": "tests/include/mock/mock_http_server.hpp",
+      "size": 2880,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/include/mock/mock_log_receiver.hpp",
+      "size": 1455,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/include/mock/mock_lsg_server.hpp",
+      "size": 3479,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/include/mock/mock_tcp_server.hpp",
+      "size": 1226,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/include/temp_file.hpp",
+      "size": 1170,
+      "extension": ".hpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/batch_tests.cpp",
+      "size": 2019,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/buffer_tests.cpp",
+      "size": 1931,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/datetime_tests.cpp",
+      "size": 352,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/dbn_decoder_tests.cpp",
+      "size": 47893,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/dbn_encoder_tests.cpp",
+      "size": 2133,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/dbn_file_store_tests.cpp",
+      "size": 3375,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/dbn_tests.cpp",
+      "size": 1490,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/file_stream_tests.cpp",
+      "size": 1660,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/flag_set_tests.cpp",
+      "size": 1845,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/historical_tests.cpp",
+      "size": 37601,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/http_client_tests.cpp",
+      "size": 1449,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/live_blocking_tests.cpp",
+      "size": 21060,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/live_tests.cpp",
+      "size": 1003,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/live_threaded_tests.cpp",
+      "size": 13663,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/log_tests.cpp",
+      "size": 1774,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/metadata_tests.cpp",
+      "size": 1529,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/mock_http_server.cpp",
+      "size": 7889,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/mock_lsg_server.cpp",
+      "size": 6986,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/mock_tcp_server.cpp",
+      "size": 3747,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/pretty_tests.cpp",
+      "size": 3947,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/record_tests.cpp",
+      "size": 8846,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/scoped_thread_tests.cpp",
+      "size": 1349,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/stream_op_helper_tests.cpp",
+      "size": 2643,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/symbol_map_tests.cpp",
+      "size": 12825,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/symbology_tests.cpp",
+      "size": 1459,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/tcp_client_tests.cpp",
+      "size": 4944,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/src/zstd_stream_tests.cpp",
+      "size": 1552,
+      "extension": ".cpp",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "vcpkg.json",
+      "size": 242,
+      "extension": ".json",
+      "is_binary": false,
+      "is_large": false,
+      "category": "text"
+    }
+  ],
+  "completion_time": "2025-11-18T22:28:42.107950Z",
+  "docs_created": 556,
+  "total_bytes_written": 1905964,
+  "estimated_total_words": 286957,
+  "checksum_count": 555,
+  "verified": true
+}
